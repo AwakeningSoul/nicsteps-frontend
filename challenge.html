@@ -1,262 +1,230 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Join the NICSTEPS 28 Day Healthy Steps Challenge. Set your step target, track your progress and take healthy steps together.">
-  <title>28 Day Healthy Steps Challenge | NICSTEPS</title>
+  <meta name="theme-color" content="#f5f2e9">
+  <meta name="description" content="The NICSTEPS 28 Day Step Challenge community prize draw.">
+  <title>NICSTEPS | Community Prize Draw</title>
   <link rel="stylesheet" href="challenge.css">
+  <script src="challenge.js" defer></script>
 </head>
+
 <body>
+  <main class="draw-page">
 
-<header class="challenge-header">
-  <a href="index.html" class="brand">NICSTEPS</a>
-  <nav class="header-links">
-    <a href="#leaderboard" class="leaderboard-link">Leaderboard</a>
-    <a href="index.html" class="back-link">Back to shop</a>
-  </nav>
-</header>
-
-  <main>
-    <section class="challenge-hero">
-  <p class="eyebrow">NICSTEPS COMMUNITY</p>
-  <h1>28 Day<br>Healthy Steps Challenge</h1>
-  <p class="hero-text">
-    Small steps. Steady progress. Stronger habits.
-  </p>
-
-  <div class="challenge-countdown">
-    <p class="countdown-label">THE CHALLENGE BEGINS IN</p>
-
-    <div id="challenge-countdown" class="countdown-display">
-      <span>Loading countdown...</span>
-    </div>
-
-    <p id="countdown-message" class="countdown-message">
-      Get ready to take your first step.
-    </p>
-  </div>
-
-  <a href="#join" class="primary-button">Join the challenge</a>
-</section>
-
-    
-<section class="challenge-infographic" aria-labelledby="challenge-guide-title">
-  <div class="challenge-guide-heading">
-    <p class="eyebrow">YOUR CHALLENGE AT A GLANCE</p>
-    <h2 id="challenge-guide-title">Your journey starts here.</h2>
-    <p>
-      Everything you need to know about joining, tracking your
-      steps, reporting your progress and entering the prize draw.
-    </p>
-  </div>
-
-  <button
-    class="challenge-image-button"
-    id="challenge-image-open"
-    type="button"
-    aria-label="Enlarge the NICSTEPS 28-Day Challenge guide"
-  >
-    <img
-      src="images/28-Challenge.png"
-      alt="NICSTEPS 28-Day Healthy Steps Challenge guide showing registration, daily targets, step tracking, weekly reports, an example leaderboard, a £40 NICSTEPS voucher grand prize, three 40% off runner-up prizes and weekly prize-draw entries."
-      loading="lazy"
-    >
-    <span class="challenge-image-hint">
-      <span aria-hidden="true">⌕</span> Tap to enlarge
-    </span>
-  </button>
-
-  <p class="challenge-guide-note">
-    Every step counts. Take part at your own pace.
-  </p>
-</section>
-
-<div
-  class="challenge-image-modal"
-  id="challenge-image-modal"
-  role="dialog"
-  aria-modal="true"
-  aria-label="Enlarged NICSTEPS challenge guide"
-  aria-hidden="true"
->
-  <button
-    class="challenge-modal-close"
-    id="challenge-image-close"
-    type="button"
-    aria-label="Close enlarged image"
-  >×</button>
-
-  <div class="challenge-modal-scroll">
-    <img
-      src="images/28-Challenge.png"
-      alt="Enlarged NICSTEPS 28-Day Healthy Steps Challenge guide"
-    >
-  </div>
-</div>
-
-    <section class="challenge-intro">
-      <h2>One step at a time.</h2>
-      <p>
-        Set your daily step target, keep moving at your own pace
-        and celebrate your progress over 28 days.
-      </p>
-    </section>
-
-    
-    
-<section class="how-it-works">
-  <div class="section-heading">
-    <p class="eyebrow">YOUR 28 DAY JOURNEY</p>
-    <h2>How it works.</h2>
-    <p>Four weeks. One step at a time. Progress at your own pace.</p>
-  </div>
-
-  <div class="steps-grid">
-
-    <article class="step-card">
-      <span class="step-number">01</span>
-      <h3>Choose your target</h3>
-      <p>Register and select a daily step target that feels right for you.</p>
-
-      <details class="step-info">
-        <summary aria-label="More information about choosing your target">i</summary>
-        <div class="step-info-content">
-          <p>Choose from our daily step targets and pick one that feels achievable for you. You can challenge yourself, but remember that consistency matters more than speed.</p>
-        </div>
-      </details>
-    </article>
-
-    <article class="step-card">
-      <span class="step-number">02</span>
-      <h3>Keep moving</h3>
-      <p>Work towards your daily target and build healthy movement habits.</p>
-
-      <details class="step-info">
-        <summary aria-label="More information about keeping moving">i</summary>
-        <div class="step-info-content">
-          <p>Fit your steps into everyday life. Walk to the shops, take the stairs, go for a stroll or enjoy a longer walk. Every step counts towards your daily target.</p>
-        </div>
-      </details>
-    </article>
-
-    <article class="step-card">
-      <span class="step-number">03</span>
-      <h3>Report each week</h3>
-      <p>Submit your seven daily step totals and activity evidence each week.</p>
-
-      <details class="step-info">
-        <summary aria-label="More information about weekly reports">i</summary>
-        <div class="step-info-content">
-          <p>You can use any suitable step-tracking device or app, including Fitbit, Apple Health, Google Fit, Samsung Health or your phone's built-in step counter.</p>
-          <p>When submitting your weekly report, upload clear screenshots showing your recorded steps as evidence. You don't need a Fitbit — any suitable tracker is welcome, as long as it provides clear evidence of your activity.</p>
-        </div>
-      </details>
-    </article>
-
-    <article class="step-card">
-      <span class="step-number">04</span>
-      <h3>Celebrate progress</h3>
-      <p>Earn points for meeting your target and follow the verified leaderboard.</p>
-
-      <details class="step-info">
-        <summary aria-label="More information about celebrating progress">i</summary>
-        <div class="step-info-content">
-          <p>Your verified weekly reports earn points based on how consistently you meet your daily target. Follow the leaderboard to see your progress and celebrate your achievements.</p>
-        </div>
-      </details>
-    </article>
-
-  </div>
-</section>
-
-    <section class="join-section" id="join">
-      <h2>Ready to take part?</h2>
-      <p>Register for the NICSTEPS Healthy Steps Challenge.</p>
-      <a 
-        id="registration-link"
-        href="https://docs.google.com/forms/d/e/1FAIpQLSct7XSMuRREjM1nwc5jV4VVtZeulcz5Ty5NeEs4lGW_tVGEag/viewform"
-         target="_blank"
-         rel="noopener noreferrer"
-         class="primary-button">
-        Register now
+    <header class="brand">
+      <a href="index.html" aria-label="NICSTEPS home">
+        NIC<span>STEPS</span>
       </a>
-    </section>
+      <p>THE COMMUNITY PRIZE DRAW</p>
+    </header>
 
-    
-    <section class="weekly-report-section">
-      <h2>Share your weekly progress.</h2>
-      <p>
-        Every step counts. Submit your weekly step totals
-        and upload your activity evidence.
+    <section class="hero">
+      <p class="eyebrow">FOUR PARTICIPANTS · FOUR WINNERS</p>
+
+      <h1>Your steps.<br><span>Your chance to win.</span></h1>
+
+      <p class="intro">
+        Four people are in the draw. Everyone wins a prize.
+        The draw decides who takes home £40.
       </p>
-      <a
-        id="weekly-report-link"
-        href="https://docs.google.com/forms/d/e/1FAIpQLSfCgFd15Ax2b4z6j2_GDBlbTC8HIC6kZqHWis1K81WMTc8zxg/viewform"
-        target="_blank"
-        rel="noopener noreferrer"
-        class="primary-button">
-        Submit weekly report
-      </a>
-    </section>
 
-    <section class="leaderboard-section">
-      <h2>Challenge leaderboard</h2>
-      <p>See how our community is progressing.</p>
-      <div id="leaderboard">
-        <p>Loading leaderboard...</p>
+      <div class="countdown-panel" id="countdown-panel">
+        <p class="countdown-label">THE DRAW STARTS IN</p>
+
+        <div class="countdown">
+          <div>
+            <strong id="days">--</strong>
+            <span>Days</span>
+          </div>
+          <div>
+            <strong id="hours">--</strong>
+            <span>Hours</span>
+          </div>
+          <div>
+            <strong id="minutes">--</strong>
+            <span>Minutes</span>
+          </div>
+          <div>
+            <strong id="seconds">--</strong>
+            <span>Seconds</span>
+          </div>
+        </div>
+
+        <p class="draw-date">
+          Sunday 13 December 2026 · 6:00 PM UK time
+        </p>
+      </div>
+
+      <div class="countdown-finished" id="countdown-finished" hidden>
+        <p class="eyebrow">THE COUNTDOWN IS OVER</p>
+        <h2>It's draw time!</h2>
+        <p>Visit the official RandomPicker record to see the results.</p>
       </div>
     </section>
-  </main>
 
-  
-<!-- NICSTEPS Prize Draw -->
-<section class="prize-draw-section" id="prize-draw">
-  <div class="section-heading">
-    <p class="eyebrow">NICSTEPS COMMUNITY REWARDS</p>
-    <h2>Final Prize Draw</h2>
-    <p>
-      Every eligible verified weekly report earns one entry.
-      Complete all four weeks for up to four chances to win!
+    <section class="participants">
+      <div class="section-heading">
+        <p class="eyebrow">THE ENTRIES</p>
+        <h2>Who's in the draw?</h2>
+        <p>
+          Everyone has four tickets and an equal chance of winning the £40 prize.
+        </p>
+      </div>
+
+      <div class="participant-list">
+        <div class="participant">
+          <span>Nic</span>
+          <strong>4 tickets</strong>
+        </div>
+
+        <div class="participant">
+          <span>Andys</span>
+          <strong>4 tickets</strong>
+        </div>
+
+        <div class="participant">
+          <span>The miles high club</span>
+          <strong>4 tickets</strong>
+        </div>
+
+        <div class="participant">
+          <span>GG</span>
+          <strong>4 tickets</strong>
+        </div>
+      </div>
+
+      <div class="ticket-total">
+        <span>Total entries</span>
+        <strong>16 tickets</strong>
+      </div>
+    </section>
+
+    <section class="prizes">
+      <p class="eyebrow">EVERYONE WINS</p>
+      <h2>Four prizes. Four winners.</h2>
+
+      <div class="prize-list">
+        <div class="prize-card grand-prize">
+          <span class="prize-number">01</span>
+          <div>
+            <p>THE GRAND PRIZE</p>
+            <h3>£40</h3>
+          </div>
+        </div>
+
+        <div class="prize-card">
+          <span class="prize-number">02–04</span>
+          <div>
+            <p>THREE MORE WINNERS</p>
+            <h3>40% off</h3>
+          </div>
+        </div>
+      </div>
+
+      <p class="prize-note">
+        One person is randomly selected for £40.
+        The other three each receive 40% off purchases up to £70.
+        Maximum discount saving: £28.
+      </p>
+    </section>
+
+    <section class="results" id="results" hidden>
+      <p class="eyebrow">THE DRAW IS OPEN</p>
+      <h2>Find out who won!</h2>
+
+      <p class="results-intro">
+        The countdown has finished. Visit the official NICSTEPS
+        prize draw record to see the winners.
+      </p>
+
+      <a
+        class="action-button"
+        id="results-link"
+        href="https://app.randompicker.com/record/924275x88454"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        VIEW OFFICIAL DRAW RESULTS
+      </a>
+
+      <p class="prize-note">
+        Please check the official results before submitting a claim.
+      </p>
+    </section>
+
+    <section class="claim-section" id="claim-section" hidden>
+      <p class="eyebrow">ARE YOU A WINNER?</p>
+      <h2>Claim your prize</h2>
+
+      <p class="claim-intro">
+        Check your name and prize in the official results first.
+        Then complete this form to email your claim to NICSTEPS.
+      </p>
+
+      <form id="claim-form">
+
+        <label for="claim-name">
+          Your name / challenge nickname
+        </label>
+
+        <input
+          id="claim-name"
+          name="name"
+          type="text"
+          placeholder="Your name"
+          required
+        >
+
+        <label for="claim-email">
+          Your email address
+        </label>
+
+        <input
+          id="claim-email"
+          name="email"
+          type="email"
+          placeholder="Your email"
+          required
+        >
+
+        <label for="claim-prize">
+          Which prize did you win?
+        </label>
+
+        <select id="claim-prize" name="prize" required>
+          <option value="">Select your prize</option>
+          <option value="£40 cash prize">£40 cash prize</option>
+          <option value="40% discount">40% discount</option>
+        </select>
+
+        <p class="claim-terms">
+          The 40% discount applies to purchases up to £70,
+          with a maximum saving of £28.
+        </p>
+
+        <button type="submit" class="action-button">
+          CLAIM MY PRIZE
+        </button>
+
+      </form>
+
+      <p class="claim-note">
+        Your email application will open with your claim prepared.
+        Please press Send to submit it.
+      </p>
+    </section>
+
+    <p id="status-message" class="status-message" role="status">
+      Getting the prize draw ready…
     </p>
-  </div>
 
-  <div class="prize-draw-countdown">
-    <p class="countdown-label">ENTRIES CLOSE IN</p>
-    <div id="prize-draw-timer" aria-live="off">
-      Countdown coming soon...
-    </div>
-    <p>Sunday 13 December 2026, 6:00 PM UK time</p>
-  </div>
+    <footer>
+      <p>NICSTEPS · EVERY STEP COUNTS</p>
+    </footer>
 
-  <div class="prize-draw-rewards">
-    <h3>Prizes</h3>
-    <p>🏆 Grand Prize: £40 off a NICSTEPS order</p>
-    <p>🎁 Three runners-up: 40% off one clothing item each</p>
-    <p>All prizes are valid for 30 days after the draw.</p>
-  </div>
-
-  <div class="prize-draw-entries">
-    <h3>Prize Draw Entries</h3>
-    <p>One entry per eligible verified week, maximum four per participant.</p>
-
-    <div id="prize-draw-entry-list">
-      <p>Verified entries will appear here.</p>
-    </div>
-  </div>
-
-  <p class="prize-draw-note">
-    Free to enter. No purchase or tip necessary.
-    Entries close automatically at the deadline.
-    Winners will be drawn on 14 December 2026.
-  </p>
-</section>
-<!-- End NICSTEPS Prize Draw -->
-
-  <footer class="challenge-footer">
-    <p>© NICSTEPS — Every step counts.</p>
-  </footer>
-
-  <script src="challenge.js"></script>
+  </main>
 </body>
 </html>
