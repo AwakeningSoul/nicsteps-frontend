@@ -1,829 +1,400 @@
 
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
 :root {
-  --paper: #f3f1eb;
-  --ink: #171b1b;
-  --dark: #151b1b;
-  --accent: #c6d2ca;
-  --muted: #777d78;
+  --cream: #f5f2e9;
+  --paper: #fffefa;
+  --ink: #252a25;
+  --muted: #777d72;
+  --sage: #87977f;
+  --sage-dark: #596b55;
+  --line: #e5e2d8;
 }
 
 * {
   box-sizing: border-box;
 }
 
-html {
-  scroll-behavior: smooth;
-}
-
 body {
   margin: 0;
-  background: var(--paper);
+  background: var(--cream);
   color: var(--ink);
-  font-family: "DM Sans", Arial, sans-serif;
-  line-height: 1.6;
+  font-family: 'DM Sans', sans-serif;
 }
 
-.challenge-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 24px 7%;
-  border-bottom: 1px solid rgba(23, 27, 27, 0.12);
+.draw-page {
+  width: min(100% - 36px, 760px);
+  margin: 0 auto;
 }
 
 .brand {
+  padding: 30px 0;
+  text-align: center;
+}
+
+.brand a {
   color: var(--ink);
-  font-size: 1.4rem;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  text-decoration: none;
-}
-
-.back-link {
-  color: var(--ink);
-  text-decoration: none;
-  font-size: 0.9rem;
-}
-
-.challenge-hero {
-  min-height: 560px;
-  padding: 110px 8%;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: flex-start;
-  background: var(--dark);
-  color: var(--paper);
-}
-
-.eyebrow {
-  font-size: 0.75rem;
-  letter-spacing: 0.2em;
-  color: var(--accent);
-}
-
-.challenge-hero h1 {
-  max-width: 850px;
-  margin: 18px 0;
-  font-family: Georgia, serif;
-  font-size: clamp(3rem, 8vw, 6.5rem);
-  font-weight: 400;
-  line-height: 1.02;
-}
-
-.hero-text {
-  max-width: 500px;
-  color: #d0d4d0;
-  font-size: 1.15rem;
-}
-
-.primary-button {
-  display: inline-block;
-  margin-top: 25px;
-  padding: 15px 28px;
-  background: var(--accent);
-  color: var(--dark);
-  text-decoration: none;
+  font-size: 27px;
   font-weight: 700;
-  transition: opacity 0.2s ease;
-}
-
-.primary-button:hover {
-  opacity: 0.8;
-}
-
-.challenge-intro,
-.join-section,
-.leaderboard-section {
-  max-width: 1100px;
-  margin: auto;
-  padding: 85px 7%;
-}
-
-.challenge-intro h2,
-.join-section h2,
-.leaderboard-section h2 {
-  font-family: Georgia, serif;
-  font-size: clamp(2rem, 4vw, 3.5rem);
-  font-weight: 400;
-  line-height: 1.15;
-}
-
-.challenge-intro p,
-.join-section p,
-.leaderboard-section > p {
-  max-width: 650px;
-  color: var(--muted);
-}
-
-.join-section {
-  max-width: none;
-  background: var(--accent);
-}
-
-.join-section p {
-  color: var(--ink);
-}
-
-.join-section .primary-button {
-  background: var(--dark);
-  color: var(--paper);
-}
-
-.leaderboard-section {
-  min-height: 300px;
-}
-
-.challenge-footer {
-  padding: 30px 7%;
-  background: var(--dark);
-  color: var(--paper);
-  text-align: center;
-  font-size: 0.85rem;
-}
-
-@media (max-width: 600px) {
-  .challenge-header {
-    padding: 18px 5%;
-  }
-
-  .challenge-hero {
-    min-height: 470px;
-    padding: 75px 7%;
-  }
-
-  .challenge-intro,
-  .join-section,
-  .leaderboard-section {
-    padding: 65px 7%;
-  }
-}
-
-
-.weekly-report-section {
-  padding: 85px 7%;
-  background: #e7e9e2;
-  text-align: center;
-}
-
-.weekly-report-section h2 {
-  font-family: Georgia, serif;
-  font-size: clamp(2rem, 4vw, 3.5rem);
-  font-weight: 400;
-  line-height: 1.15;
-}
-
-.weekly-report-section p {
-  max-width: 600px;
-  margin: 15px auto;
-  color: #777d78;
-}
-
-.weekly-report-section .primary-button {
-  background: #151b1b;
-  color: #f3f1eb;
-}
-
-
-.how-it-works {
-  padding: 90px 7%;
-  background: #f3f1eb;
-}
-
-.section-heading {
-  max-width: 650px;
-  margin: 0 auto 45px;
-  text-align: center;
-}
-
-.section-heading .eyebrow {
-  color: #777d78;
-}
-
-.section-heading h2 {
-  font-family: Georgia, serif;
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  font-weight: 400;
-  margin: 12px 0;
-}
-
-.section-heading > p:last-child {
-  color: #777d78;
-}
-
-.steps-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 18px;
-  max-width: 1200px;
-  margin: 0 auto;
-}
-
-.step-card {
-  padding: 30px 24px;
-  background: #e7e9e2;
-  min-height: 240px;
-}
-
-.step-number {
-  display: block;
-  margin-bottom: 28px;
-  color: #777d78;
-  font-size: 0.85rem;
-  letter-spacing: 0.15em;
-}
-
-.step-card h3 {
-  font-family: Georgia, serif;
-  font-size: 1.5rem;
-  font-weight: 400;
-}
-
-.step-card p {
-  color: #777d78;
-  font-size: 0.95rem;
-}
-
-/* Desktop: four cards */
-.steps-grid {
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-}
-
-/* Tablet: two cards */
-@media (max-width: 700px) {
-  .steps-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-/* Mobile: one card */
-@media (max-width: 500px) {
-  .steps-grid {
-    grid-template-columns: 1fr;
-  }
-}
-
-
-/* Expandable information inside How It Works cards */
-
-.step-card {
-  position: relative;
-  padding: 30px 24px;
-  background: #e7e9e2;
-  min-height: 240px;
-}
-
-.step-info {
-  margin-top: 22px;
-}
-
-.step-info summary {
-  position: absolute;
-  top: 65px;
-  right: 18px;
-  width: 27px;
-  height: 27px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  border: 1px solid #777d78;
-  border-radius: 50%;
-  color: #555e58;
-  font-family: Georgia, serif;
-  font-size: 15px;
-  font-style: italic;
-  cursor: pointer;
-  list-style: none;
-  transition: background 0.2s ease, color 0.2s ease;
-}
-
-.step-info summary::-webkit-details-marker {
-  display: none;
-}
-
-.step-info summary:hover,
-.step-info[open] summary {
-  background: #151b1b;
-  color: #f3f1eb;
-}
-
-.step-info-content {
-  padding-top: 12px;
-  border-top: 1px solid rgba(119, 125, 120, 0.3);
-}
-
-.step-info-content p {
-  color: #555e58;
-  font-size: 0.9rem;
-  line-height: 1.65;
-  overflow-wrap: anywhere;
-}
-
-.step-info-content p + p {
-  margin-top: 10px;
-}
-
-/* Keep information readable on smaller screens */
-
-@media (max-width: 850px) {
-  .step-card {
-    min-width: 0;
-  }
-}
-
-@media (max-width: 500px) {
-  .how-it-works {
-    padding: 65px 6%;
-  }
-
-  .step-card {
-    padding: 25px 55px 25px 22px;
-    min-height: auto;
-  }
-
-  .step-info summary {
-    top: 22px;
-    right: 17px;
-  }
-
-  .step-info-content p {
-    font-size: 0.9rem;
-  }
-}
-
-/* How It Works - responsive card layout */
-
-/* Desktop: 4 cards in one row */
-@media screen and (min-width: 851px) {
-  .steps-grid {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-  }
-}
-
-/* Tablet: 2 cards per row */
-@media screen and (min-width: 501px) and (max-width: 850px) {
-  .steps-grid {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  }
-}
-
-/* Phone: 1 card per row */
-@media screen and (max-width: 500px) {
-  .steps-grid {
-    display: grid;
-    grid-template-columns: 1fr !important;
-  }
-}
-
-/* Header navigation links */
-.header-links {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-}
-
-.leaderboard-link {
-  display: inline-block;
-  padding: 10px 18px;
-  border: 1px solid var(--ink);
-  border-radius: 3px;
-  color: var(--ink);
+  letter-spacing: 3px;
   text-decoration: none;
-  font-size: 13px;
-  transition: background 0.2s ease, color 0.2s ease;
 }
 
-.leaderboard-link:hover {
-  background: var(--ink);
-  color: #fff;
+.brand a span {
+  color: var(--sage-dark);
 }
 
-.back-link {
-  color: var(--ink);
-  text-decoration: none;
-  font-size: 13px;
-  transition: opacity 0.2s ease;
-}
-
-.back-link:hover {
-  opacity: 0.6;
-}
-
-/* Mobile header */
-@media (max-width: 500px) {
-  .header-links {
-    gap: 12px;
-  }
-
-  .leaderboard-link {
-    padding: 8px 11px;
-    font-size: 12px;
-  }
-
-  .back-link {
-    font-size: 12px;
-  }
-}
-
-/* Leaderboard table */
-
-.leaderboard-table {
-  width: 100%;
-  max-width: 900px;
-  margin: 35px auto 0;
-  border-collapse: collapse;
-  background: #e7e9e2;
-  text-align: left;
-}
-
-.leaderboard-table th {
-  background: #151b1b;
-  color: #f3f1eb;
-  padding: 16px;
-  font-size: 0.85rem;
-  font-weight: 500;
-}
-
-.leaderboard-table td {
-  padding: 16px;
-  border-bottom: 1px solid #d1d5cd;
-  color: #171b1b;
-  font-size: 0.9rem;
-}
-
-.leaderboard-table tbody tr:hover {
-  background: #dce1d9;
-}
-
-@media (max-width: 600px) {
-  .leaderboard-table th,
-  .leaderboard-table td {
-    padding: 10px 7px;
-    font-size: 0.75rem;
-  }
-}
-
-/* Challenge countdown */
-.challenge-countdown {
-  margin: 35px auto;
-  text-align: center;
-}
-
+.brand p,
+.eyebrow,
 .countdown-label {
-  margin-bottom: 14px;
-  font-size: 12px;
-  letter-spacing: 2px;
+  color: var(--sage-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+}
+
+.brand p {
+  margin: 7px 0 0;
+  font-size: 9px;
+}
+
+.hero {
+  padding: 55px 20px 65px;
+  text-align: center;
+  background: var(--paper);
+  border-radius: 8px;
+}
+
+.hero h1,
+.section-heading h2,
+.prizes h2,
+.results h2,
+.claim-section h2,
+.countdown-finished h2 {
+  font-family: 'Playfair Display', serif;
   font-weight: 600;
-  color: #ffffff;
 }
 
-.countdown-display {
-  display: flex;
-  justify-content: center;
-  gap: 14px;
-  flex-wrap: wrap;
-  font-size: 2rem;
-  font-weight: 700;
-  color: #ffffff;
+.hero h1 {
+  margin: 18px 0;
+  font-size: clamp(42px, 8vw, 67px);
+  line-height: 1.08;
 }
 
-.countdown-unit {
-  min-width: 75px;
-  color: #ffffff;
+.hero h1 span {
+  color: var(--sage-dark);
 }
 
-.countdown-unit span {
-  display: block;
-  font-size: 11px;
-  font-weight: 400;
-  letter-spacing: 1px;
-  text-transform: uppercase;
-  color: #d6ded6;
-}
-
-.countdown-message {
-  margin-top: 16px;
-  font-size: 14px;
-  color: #ffffff;
-}
-
-@media (max-width: 500px) {
-  .countdown-display {
-    gap: 8px;
-    font-size: 1.5rem;
-  }
-
-  .countdown-unit {
-    min-width: 60px;
-  }
-}
-
-
-/* =========================================
-   NICSTEPS 28-Day Challenge Infographic
-   ========================================= */
-
-.challenge-infographic {
-  padding: 85px 7%;
-  background: #e7e9e2;
-  text-align: center;
-}
-
-.challenge-guide-heading {
-  max-width: 720px;
-  margin: 0 auto 36px;
-}
-
-.challenge-guide-heading .eyebrow {
-  color: #526258;
-  font-weight: 700;
-}
-
-.challenge-guide-heading h2 {
-  margin: 12px 0 18px;
-  color: var(--ink);
-  font-family: Georgia, serif;
-  font-size: clamp(2rem, 4vw, 3.5rem);
-  font-weight: 400;
-  line-height: 1.15;
-}
-
-.challenge-guide-heading > p:last-child {
-  color: #555e58;
-  font-size: 1rem;
-  line-height: 1.7;
-}
-
-/* Infographic image */
-
-.challenge-image-button {
-  position: relative;
-  display: block;
-  width: 100%;
-  max-width: 1100px;
+.intro {
+  max-width: 440px;
   margin: 0 auto;
-  padding: 0;
-  border: 1px solid #cbd4ca;
-  border-radius: 16px;
-  overflow: hidden;
-  background: var(--dark);
-  box-shadow: 0 18px 45px rgba(21, 27, 27, 0.12);
-  cursor: zoom-in;
-}
-
-.challenge-image-button img {
-  display: block;
-  width: 100%;
-  height: auto;
-  transition: transform 0.3s ease;
-}
-
-.challenge-image-button:hover img {
-  transform: scale(1.02);
-}
-
-.challenge-image-button:focus-visible,
-.challenge-modal-close:focus-visible {
-  outline: 3px solid #6e9877;
-  outline-offset: 4px;
-}
-
-/* Tap to enlarge label */
-
-.challenge-image-hint {
-  position: absolute;
-  right: 16px;
-  bottom: 16px;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 10px 17px;
-  border-radius: 30px;
-  background: rgba(21, 27, 27, 0.92);
-  color: #fff;
-  font-size: 0.85rem;
-  font-weight: 600;
-  pointer-events: none;
-}
-
-.challenge-guide-note {
-  margin: 24px auto 0;
-  color: #526258;
-  font-size: 0.95rem;
-}
-
-/* Fullscreen enlarged image */
-
-.challenge-image-modal {
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  display: none;
-  background: rgba(8, 16, 12, 0.96);
-}
-
-.challenge-image-modal.is-open {
-  display: block;
-}
-
-.challenge-modal-scroll {
-  width: 100%;
-  height: 100%;
-  padding: 85px 24px 30px;
-  overflow: auto;
-  text-align: center;
-}
-
-.challenge-modal-scroll img {
-  display: block;
-  width: 100%;
-  max-width: 1500px;
-  height: auto;
-  margin: 0 auto;
-  border-radius: 10px;
-}
-
-.challenge-modal-close {
-  position: fixed;
-  top: 18px;
-  right: 20px;
-  z-index: 10000;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 46px;
-  height: 46px;
-  padding: 0;
-  border: 1px solid #dce1d9;
-  border-radius: 50%;
-  background: #f3f1eb;
-  color: #151b1b;
-  font-size: 30px;
-  line-height: 1;
-  cursor: pointer;
-}
-
-body.challenge-modal-active {
-  overflow: hidden;
-}
-
-/* Mobile layout */
-
-@media (max-width: 700px) {
-  .challenge-infographic {
-    padding: 60px 5%;
-  }
-
-  .challenge-guide-heading {
-    margin-bottom: 28px;
-  }
-
-  .challenge-image-button {
-    border-radius: 10px;
-  }
-
-  .challenge-image-hint {
-    right: 8px;
-    bottom: 8px;
-    padding: 8px 12px;
-    font-size: 0.75rem;
-  }
-
-  .challenge-modal-scroll {
-    padding: 85px 12px 24px;
-  }
-
-  /* Allow the infographic to be read by
-     scrolling horizontally when enlarged */
-  .challenge-modal-scroll img {
-    width: 1100px;
-    max-width: none;
-  }
-
-  .challenge-modal-close {
-    top: 12px;
-    right: 12px;
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .challenge-image-button img {
-    transition: none;
-  }
-}
-
-
-/* =========================================
-   NICSTEPS FINAL PRIZE DRAW
-   ========================================= */
-
-.prize-draw-section {
-  padding: 85px 6%;
-  background: #f3f1eb;
-  color: #151b1b;
-  text-align: center;
-}
-
-.prize-draw-section .section-heading {
-  max-width: 700px;
-  margin: 0 auto 40px;
-}
-
-.prize-draw-section .section-heading h2 {
-  font-size: clamp(2rem, 5vw, 3.2rem);
-  margin: 12px 0 18px;
-}
-
-.prize-draw-section .section-heading p {
-  line-height: 1.7;
-}
-
-/* Countdown */
-
-.prize-draw-countdown {
-  max-width: 760px;
-  margin: 0 auto 30px;
-  padding: 35px 24px;
-  border-radius: 18px;
-  background: #151b1b;
-  color: #fff;
-}
-
-.prize-draw-countdown .countdown-label {
-  color: #b6d4bb;
-  letter-spacing: 2px;
-  font-size: 0.8rem;
-  font-weight: 700;
-}
-
-#prize-draw-timer {
-  margin: 20px 0;
-  font-size: clamp(1.8rem, 5vw, 3rem);
-  font-weight: 800;
-  letter-spacing: 2px;
-}
-
-.prize-draw-countdown > p:last-child {
-  color: #dce1d9;
-  font-size: 0.9rem;
-}
-
-/* Prizes and entries */
-
-.prize-draw-rewards,
-.prize-draw-entries {
-  max-width: 760px;
-  margin: 0 auto 30px;
-  padding: 35px 25px;
-  background: #fff;
-  border: 1px solid #dce1d9;
-  border-radius: 18px;
-  box-shadow: 0 8px 25px rgba(21, 27, 27, 0.05);
-}
-
-.prize-draw-rewards h3,
-.prize-draw-entries h3 {
-  margin-bottom: 20px;
-  font-size: 1.5rem;
-}
-
-.prize-draw-rewards p,
-.prize-draw-entries p {
-  margin: 12px 0;
-  line-height: 1.7;
-}
-
-#prize-draw-entry-list {
-  margin-top: 25px;
-}
-
-.prize-draw-note {
-  max-width: 650px;
-  margin: 25px auto 0;
-  color: #526258;
-  font-size: 0.9rem;
+  color: var(--muted);
   line-height: 1.8;
 }
 
-/* Mobile */
-
-@media (max-width: 700px) {
-  .prize-draw-section {
-    padding: 60px 5%;
-  }
-
-  .prize-draw-countdown,
-  .prize-draw-rewards,
-  .prize-draw-entries {
-    padding: 28px 18px;
-    border-radius: 12px;
-  }
-
-  #prize-draw-timer {
-    font-size: 1.8rem;
-    letter-spacing: 1px;
-  }
+.countdown-panel {
+  max-width: 540px;
+  margin: 40px auto 0;
+  padding: 25px 15px;
+  background: var(--cream);
+  border-radius: 7px;
 }
 
+.countdown-label {
+  margin: 0 0 20px;
+}
+
+.countdown {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+.countdown div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.countdown strong {
+  font-size: clamp(27px, 6vw, 42px);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.countdown span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.draw-date {
+  margin: 22px 0 0;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.countdown-finished {
+  max-width: 540px;
+  margin: 35px auto 0;
+  padding: 24px 15px;
+  background: #e7eadf;
+  border-radius: 7px;
+}
+
+.countdown-finished h2 {
+  margin: 10px 0;
+  font-size: 32px;
+}
+
+.countdown-finished p:last-child {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.participants,
+.prizes,
+.results {
+  padding: 65px 12px;
+}
+
+.section-heading {
+  text-align: center;
+}
+
+.section-heading h2,
+.prizes h2,
+.results h2,
+.claim-section h2 {
+  margin: 12px 0;
+  font-size: clamp(30px, 6vw, 40px);
+}
+
+.section-heading > p:last-child,
+.results-intro,
+.prize-note {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.participant-list {
+  margin-top: 28px;
+  overflow: hidden;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 7px;
+}
+
+.participant {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 19px 21px;
+  border-bottom: 1px solid var(--line);
+}
+
+.participant:last-child {
+  border-bottom: 0;
+}
+
+.participant strong {
+  color: var(--sage-dark);
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.ticket-total {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 5px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.ticket-total strong {
+  color: var(--ink);
+}
+
+.prizes {
+  padding-top: 45px;
+  text-align: center;
+  background: var(--paper);
+  border-radius: 8px;
+}
+
+.prize-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-top: 30px;
+  text-align: left;
+}
+
+.prize-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 125px;
+  padding: 20px;
+  background: var(--cream);
+  border-radius: 7px;
+}
+
+.grand-prize {
+  background: #e7eadf;
+}
+
+.prize-number {
+  color: var(--sage-dark);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.prize-card p {
+  margin: 0 0 6px;
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.prize-card h3 {
+  margin: 0;
+  font-family: 'Playfair Display', serif;
+  font-size: 29px;
+}
+
+.prize-note {
+  margin: 22px auto 0;
+  max-width: 450px;
+}
+
+.results {
+  text-align: center;
+}
+
+.action-button {
+  display: block;
+  width: 100%;
+  max-width: 380px;
+  padding: 17px 22px;
+  margin: 25px auto;
+  background: var(--sage-dark);
+  color: white;
+  border: 0;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.action-button:hover {
+  background: var(--ink);
+}
+
+.claim-section {
+  padding: 55px 20px;
+  margin-top: 25px;
+  background: var(--paper);
+  border-radius: 8px;
+  text-align: center;
+}
+
+.claim-intro,
+.claim-note,
+.claim-terms {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+#claim-form {
+  display: grid;
+  gap: 12px;
+  max-width: 430px;
+  margin: 30px auto 0;
+  text-align: left;
+}
+
+#claim-form label {
+  font-size: 12px;
+  font-weight: 700;
+}
+
+#claim-form input,
+#claim-form select {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: white;
+  color: var(--ink);
+  font: inherit;
+}
+
+#claim-form .action-button {
+  max-width: none;
+  margin-top: 12px;
+}
+
+.claim-terms {
+  padding: 12px;
+  background: var(--cream);
+  border-radius: 5px;
+}
+
+.claim-note {
+  margin-top: 20px;
+}
+
+.status-message {
+  min-height: 20px;
+  margin: 25px 0;
+  color: var(--muted);
+  font-size: 12px;
+  text-align: center;
+}
+
+footer {
+  padding: 25px 0 35px;
+  color: var(--muted);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 520px) {
+  .hero {
+    padding: 42px 14px;
+  }
+
+  .participants,
+  .prizes,
+  .results {
+    padding: 48px 3px;
+  }
+
+  .prize-list {
+    grid-template-columns: 1fr;
+  }
+
+  .participant {
+    padding: 17px 14px;
+    font-size: 14px;
+  }
+
+  .claim-section {
+    padding: 40px 15px;
+  }
+}
